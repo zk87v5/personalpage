@@ -11,4 +11,4 @@ yarn-error.log*
 Thumbs.db
 
 # GitHub Pages
-.github/
+# keep .github workflow files in repository
